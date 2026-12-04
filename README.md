@@ -41,6 +41,7 @@
 - [Compatibility](#compatibility)
 - [More Resources](#more-resources)
     - [Available Extensions](#available-extensions)
+    - [Documentation](#documentation)
     - [Demo Application](#demo-application)
     - [Local Development](#local-development)
 - [License](#license)
@@ -113,6 +114,7 @@ adapter (`withMarkedExtended`) is planned.
 
 | Packages      | Marked peer | Notes                                                                                                   |
 |---------------|-------------|---------------------------------------------------------------------------------------------------------|
+| 18.2.x        | `^18`       | Additive: code block header, lists numbering API, comments record API and thread view (nothing to migrate from 18.1) |
 | 18.1.x        | `^18`       | Safe-by-default runtime contract, `mx-` classes (breaking, see [MIGRATION-18.1.md](./MIGRATION-18.1.md)) |
 | 18.0.x        | `^18`       | Pin `~18.0.0` to stay on the 18.0 markup                                                                |
 | 17.x          | `^17`       |                                                                                                         |
@@ -129,14 +131,14 @@ followed [MIGRATION-18.1.md](./MIGRATION-18.1.md).
 | All - Bundle | [@fsegurai/marked-extended-bundle](https://www.npmjs.com/package/@fsegurai/marked-extended-bundle)           | ![npm](https://img.shields.io/npm/v/@fsegurai/marked-extended-bundle)      | ![downloads](https://img.shields.io/npm/dt/@fsegurai/marked-extended-bundle) | Includes all extensions in a single package for easy integration     |
 | Accordion    | [@fsegurai/marked-extended-accordion](https://www.npmjs.com/package/@fsegurai/marked-extended-accordion)     | ![npm](https://img.shields.io/npm/v/@fsegurai/marked-extended-accordion)   | ![downloads](https://img.shields.io/npm/dt/@fsegurai/marked-extended-accordion) | Add collapsible accordion sections to your markdown                  |
 | Alert        | [@fsegurai/marked-extended-alert](https://www.npmjs.com/package/@fsegurai/marked-extended-alert)             | ![npm](https://img.shields.io/npm/v/@fsegurai/marked-extended-alert)       | ![downloads](https://img.shields.io/npm/dt/@fsegurai/marked-extended-alert) | Create styled alert boxes for important information                  |
-| Code         | [@fsegurai/marked-extended-code](https://www.npmjs.com/package/@fsegurai/marked-extended-code)               | ![npm](https://img.shields.io/npm/v/@fsegurai/marked-extended-code)        | ![downloads](https://img.shields.io/npm/dt/@fsegurai/marked-extended-code) | Code blocks with titles, line numbers, highlights, diffs and groups  |
-| Comments     | [@fsegurai/marked-extended-comments](https://www.npmjs.com/package/@fsegurai/marked-extended-comments)       | ![npm](https://img.shields.io/npm/v/@fsegurai/marked-extended-comments)    | ![downloads](https://img.shields.io/npm/dt/@fsegurai/marked-extended-comments) | Add comment sections with author and timestamp metadata              |
+| Code         | [@fsegurai/marked-extended-code](https://www.npmjs.com/package/@fsegurai/marked-extended-code)               | ![npm](https://img.shields.io/npm/v/@fsegurai/marked-extended-code)        | ![downloads](https://img.shields.io/npm/dt/@fsegurai/marked-extended-code) | Code blocks with titles, line numbers, highlights, diffs, groups and an opt-in header row with an actions slot |
+| Comments     | [@fsegurai/marked-extended-comments](https://www.npmjs.com/package/@fsegurai/marked-extended-comments)       | ![npm](https://img.shields.io/npm/v/@fsegurai/marked-extended-comments)    | ![downloads](https://img.shields.io/npm/dt/@fsegurai/marked-extended-comments) | Comment threads from markdown or records, with a live thread view (`/thread`) |
 | Core         | [@fsegurai/marked-extended-core](https://www.npmjs.com/package/@fsegurai/marked-extended-core)               | ![npm](https://img.shields.io/npm/v/@fsegurai/marked-extended-core)        | ![downloads](https://img.shields.io/npm/dt/@fsegurai/marked-extended-core) | Shared runtime helpers (bundled into every package; for authors)     |
 | Embeds       | [@fsegurai/marked-extended-embeds](https://www.npmjs.com/package/@fsegurai/marked-extended-embeds)           | ![npm](https://img.shields.io/npm/v/@fsegurai/marked-extended-embeds)      | ![downloads](https://img.shields.io/npm/dt/@fsegurai/marked-extended-embeds) | Easily embed content from various platforms (YouTube, Twitter, etc.) |
 | Footnote     | [@fsegurai/marked-extended-footnote](https://www.npmjs.com/package/@fsegurai/marked-extended-footnote)       | ![npm](https://img.shields.io/npm/v/@fsegurai/marked-extended-footnote)    | ![downloads](https://img.shields.io/npm/dt/@fsegurai/marked-extended-footnote) | Add footnotes with automatic numbering                               |
 | Inline       | [@fsegurai/marked-extended-inline](https://www.npmjs.com/package/@fsegurai/marked-extended-inline)           | ![npm](https://img.shields.io/npm/v/@fsegurai/marked-extended-inline)      | ![downloads](https://img.shields.io/npm/dt/@fsegurai/marked-extended-inline) | Inline marks: ==highlight==, optional ++insert++, ^superscript^ and ~subscript~ |
 | Kanban       | [@fsegurai/marked-extended-kanban](https://www.npmjs.com/package/@fsegurai/marked-extended-kanban)           | ![npm](https://img.shields.io/npm/v/@fsegurai/marked-extended-kanban)      | ![downloads](https://img.shields.io/npm/dt/@fsegurai/marked-extended-kanban) | Create kanban boards with customizable columns and cards             |
-| Lists        | [@fsegurai/marked-extended-lists](https://www.npmjs.com/package/@fsegurai/marked-extended-lists)             | ![npm](https://img.shields.io/npm/v/@fsegurai/marked-extended-lists)       | ![downloads](https://img.shields.io/npm/dt/@fsegurai/marked-extended-lists) | Enhanced list formatting options                                     |
+| Lists        | [@fsegurai/marked-extended-lists](https://www.npmjs.com/package/@fsegurai/marked-extended-lists)             | ![npm](https://img.shields.io/npm/v/@fsegurai/marked-extended-lists)       | ![downloads](https://img.shields.io/npm/dt/@fsegurai/marked-extended-lists) | Lettered/Roman numbering, task items and a public numbering API      |
 | Slide        | [@fsegurai/marked-extended-slide](https://www.npmjs.com/package/@fsegurai/marked-extended-slide)             | ![npm](https://img.shields.io/npm/v/@fsegurai/marked-extended-slide)       | ![downloads](https://img.shields.io/npm/dt/@fsegurai/marked-extended-slide) | Create slide decks directly from markdown content                    |
 | Source Map   | [@fsegurai/marked-extended-source-map](https://www.npmjs.com/package/@fsegurai/marked-extended-source-map)   | ![npm](https://img.shields.io/npm/v/@fsegurai/marked-extended-source-map)  | ![downloads](https://img.shields.io/npm/dt/@fsegurai/marked-extended-source-map) | Source line numbers and safe heading ids for editor-preview scroll sync |
 | Spoiler      | [@fsegurai/marked-extended-spoiler](https://www.npmjs.com/package/@fsegurai/marked-extended-spoiler)         | ![npm](https://img.shields.io/npm/v/@fsegurai/marked-extended-spoiler)     | ![downloads](https://img.shields.io/npm/dt/@fsegurai/marked-extended-spoiler) | Hide content behind spoiler tags                                     |
@@ -146,6 +148,11 @@ followed [MIGRATION-18.1.md](./MIGRATION-18.1.md).
 | TOC          | [@fsegurai/marked-extended-toc](https://www.npmjs.com/package/@fsegurai/marked-extended-toc)                 | ![npm](https://img.shields.io/npm/v/@fsegurai/marked-extended-toc)         | ![downloads](https://img.shields.io/npm/dt/@fsegurai/marked-extended-toc) | Generate a table of contents with [toc] or [toc:N]                   |
 | Typographic  | [@fsegurai/marked-extended-typographic](https://www.npmjs.com/package/@fsegurai/marked-extended-typographic) | ![npm](https://img.shields.io/npm/v/@fsegurai/marked-extended-typographic) | ![downloads](https://img.shields.io/npm/dt/@fsegurai/marked-extended-typographic) | Improve typography with smart quotes, dashes, and more               |
 | Wikilinks    | [@fsegurai/marked-extended-wikilinks](https://www.npmjs.com/package/@fsegurai/marked-extended-wikilinks)     | ![npm](https://img.shields.io/npm/v/@fsegurai/marked-extended-wikilinks)   | ![downloads](https://img.shields.io/npm/dt/@fsegurai/marked-extended-wikilinks) | Wiki-style [[target#heading\|alias]] links resolved by your callback |
+
+### Documentation
+
+Versioned documentation for the current release is in [docs/18.2.0](./docs/18.2.0/content/README.md); what changed
+is in its [release notes](./CHANGELOG.md).
 
 ### Demo Application
 
