@@ -114,6 +114,7 @@ adapter (`withMarkedExtended`) is planned.
 
 | Packages      | Marked peer | Notes                                                                                                   |
 |---------------|-------------|---------------------------------------------------------------------------------------------------------|
+| 18.3.x        | `^18`       | Additive: host-owned chrome hooks for the comments thread view (nothing to migrate from 18.2) |
 | 18.2.x        | `^18`       | Additive: code block header, lists numbering API, comments record API and thread view (nothing to migrate from 18.1) |
 | 18.1.x        | `^18`       | Safe-by-default runtime contract, `mx-` classes (breaking, see [MIGRATION-18.1.md](./MIGRATION-18.1.md)) |
 | 18.0.x        | `^18`       | Pin `~18.0.0` to stay on the 18.0 markup                                                                |
@@ -151,7 +152,7 @@ followed [MIGRATION-18.1.md](./MIGRATION-18.1.md).
 
 ### Documentation
 
-Versioned documentation for the current release is in [docs/18.2.0](./docs/18.2.0/content/README.md); what changed
+Versioned documentation for the current release is in [docs/18.3.0](./docs/18.3.0/content/README.md); what changed
 is in its [release notes](./CHANGELOG.md).
 
 ### Demo Application
